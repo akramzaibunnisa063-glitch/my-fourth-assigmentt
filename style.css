@@ -1,0 +1,41 @@
+body{
+  background-image:url(./snow\ w.jpg) ;  
+  background-repeat:no-repeat;
+  background-size: cover;
+  height: 937px;
+}
+img{
+  width: 250px;
+  filter: grayscale();
+  
+  border-radius: 3%;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    margin: top 150px; ;
+}
+.wish{
+    background-color: #ffe2ff94;
+    text-align: center;
+    border-radius: 3px;
+    padding: 100px;
+    margin-left: 15px;
+}
+h1{
+    font-family:arial;
+  color: rgb(57, 7, 194);
+  font-size: 45px;
+}
+p{
+    font-family: cambria;
+    color: rgb(79, 79, 207);
+    font-size: 30px;
+}
+h3{
+ margin-top: 60px;
+}
+
+img:hover{
+  filter: none;
+}
